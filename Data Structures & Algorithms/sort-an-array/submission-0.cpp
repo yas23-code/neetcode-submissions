@@ -1,15 +1,12 @@
 class Solution {
 public:
-
     void merge(vector<int>& nums, int left, int mid, int right) {
-
         vector<int> temp;
 
         int i = left;
         int j = mid + 1;
 
         while(i <= mid && j <= right) {
-
             if(nums[i] <= nums[j]) {
                 temp.push_back(nums[i]);
                 i++;
@@ -36,9 +33,9 @@ public:
     }
 
     void mergeSort(vector<int>& nums, int left, int right) {
-
-        if(left >= right)
+        if(left >= right) {
             return;
+        }
 
         int mid = left + (right - left) / 2;
 
@@ -49,9 +46,7 @@ public:
     }
 
     vector<int> sortArray(vector<int>& nums) {
-
-        mergeSort(nums, 0, nums.size() - 1);
-
+        mergeSort(nums, 0, (int)nums.size() - 1);
         return nums;
     }
 };
